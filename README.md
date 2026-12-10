@@ -32,7 +32,7 @@ To know more info about me, Plz look over my CV.
 To contact me, Pls use Email
 </div>
 <div align="center">
-<a href="mailto:yoon303@korea.ac.kr"><img src="https://img.shields.io/badge/Gmail-DCDCDC?style=flat-square&logo=Gmail&logoColor=EA4335"/>
+<a href="mailto:yoon303b@gmail.com"><img src="https://img.shields.io/badge/Gmail-DCDCDC?style=flat-square&logo=Gmail&logoColor=EA4335"/>
 </div>
 
 
